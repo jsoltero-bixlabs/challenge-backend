@@ -2,6 +2,6 @@
   "proccess": [
       ],
   "races": [
-    { "id": 1, "name": "husky",}
+    { "id": 1, "name": "husky"}
   ]
 }
